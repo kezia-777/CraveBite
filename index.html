@@ -5,15 +5,46 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>CraveBite | have cravings , just have a Bite !</title>
+    <title>CraveBite | Have cravings, just have a bite!</title>
 
+    <!-- External CSS -->
     <link rel="stylesheet" href="style.css">
-    <script src="js/script.js" defer></script>
+
+    <!-- Google Fonts CDN -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Internal CSS -->
+    <style>
+        .task-heading {
+            text-align: center;
+            color: #b45309;
+            padding: 15px;
+        }
+
+        iframe, video {
+            max-width: 100%;
+        }
+
+        .media-section {
+            text-align: center;
+            padding: 30px;
+        }
+    </style>
+
+    <!-- External JavaScript -->
+    <script src="script.js" defer></script>
 </head>
 
 <body>
 
-    
+    <!-- Header -->
     <header>
         <h1>CRAVEBITE</h1>
 
@@ -21,32 +52,47 @@
             <a href="#home">Home</a>
             <a href="#about">About</a>
             <a href="#menu">Menu</a>
+            <a href="#videos">Videos</a>
             <a href="#contact">Contact</a>
         </nav>
 
-       
+        <button id="musicButton" type="button">
+            <i class="fa-solid fa-music"></i> Turn Music On
+        </button>
     </header>
 
     <!-- Home -->
     <section id="home">
+
         <h2>Good Food. Great Mood.</h2>
-        <p>Your cravings, delivered!</p>
+
+        <p style="font-weight: bold; color: #b45309;">
+            have cravings, just have a Bite!
+        </p>
 
         <img src="a_clean_modern_food_brand_logo_on_a_light_cream_i.png"
-             alt="Biryani">
+             alt="CraveBite Logo">
 
         <br>
+
         <a href="#menu">Explore Menu</a>
+
         <p id="greeting"></p>
+
     </section>
 
     <!-- About -->
     <section id="about">
+
         <h2>About Us</h2>
 
-        <p>CraveBite brings delicious food to your doorstep.</p>
+        <p>
+            CraveBite brings delicious food to your doorstep.
+            Enjoy fresh ingredients, amazing taste and quick delivery!
+        </p>
 
         <h3>Why Choose Us?</h3>
+
         <ul>
             <li>Fresh Food</li>
             <li>Affordable Prices</li>
@@ -55,81 +101,187 @@
         </ul>
 
         <h3>How It Works</h3>
+
         <ol>
             <li>Choose your food</li>
             <li>Place your order</li>
             <li>Enjoy your meal</li>
         </ol>
+
     </section>
 
     <!-- Menu -->
     <section id="menu">
+
         <h2>Our Menu</h2>
+
         <div id="products"></div>
+
     </section>
 
     <!-- Pricing -->
-    <section id="pricing">
-        <h2>Our Prices</h2>
+     <table border="1">
+   <thead>
+    <tr>
+        <th>Food Item</th>
+        <th>Price</th>
+        <th>Action</th>
+    </tr>
+</thead>
 
-        <table border="1">
-            <caption>Food Combo Prices</caption>
-            <tr>
-                <th>Food</th>
-                <th>Price</th>
-            </tr>
-            <tr>
-                <td>Burger Combo</td>
-                <td>₹199</td>
-            </tr>
-            <tr>
-                <td>Pizza Combo</td>
-                <td>₹249</td>
-            </tr>
-            <tr>
-                <td>Family Combo</td>
-                <td>₹449</td>
-            </tr>
-        </table>
+<tbody>
+    <tr>
+         <td>🍗 Chicken Biryani</td>
+        <td>₹220</td>
+        <td><button class="add-btn">Add</button></td>
+    </tr>
+
+    <tr>
+          <td>🌯 Shawarma</td>
+        <td>₹150</td>
+        <td><button class="add-btn">Add</button></td>
+    </tr>
+
+    <tr>
+        <td>🍕 Pizza</td>
+        <td>₹199</td>
+        <td><button class="add-btn">Add</button></td>
+    </tr>
+
+    <tr>
+        <td>🍔 Burger</td>
+        <td>₹120</td>
+        <td><button class="add-btn">Add</button></td>
+    </tr>
+
+    <tr>
+        <td>🍜 Chicken Noodles</td>
+        <td>₹180</td>
+        <td><button class="add-btn">Add</button></td>
+    </tr>
+</tbody>
+     </table>
+    <!-- Video Section -->
+    <section id="videos" class="media-section">
+
+        <h2 class="task-heading">Our Food Preparation</h2>
+
+        <h3>Watch How We Serve!</h3>
+
+        <video width="600" controls poster="Shawarma.jpg">
+
+            <source src="Serving.mp4" type="video/mp4">
+
+            Your browser does not support video.
+
+        </video>
+
     </section>
 
-    
+    <!-- YouTube Video -->
+    <section class="media-section">
+
+        <h2 class="task-heading">Biryani Preparation </h2>
+
+        <iframe
+            width="560"
+            height="315"
+            src="https://www.youtube.com/embed/uygb90-MDPw"
+            title="Chicken Dum Biryani Preparation"
+            allowfullscreen>
+        </iframe>
+
+    </section>
+
+    <!-- Background Audio -->
+    <section id="music" class="media-section">
+
+        <h2 class="task-heading">Enjoy Our Background Music</h2>
+
+        <audio id="backgroundMusic" loop>
+
+            <source src="brand-theme.mp3" type="audio/mpeg">
+
+            Your browser does not support audio.
+
+        </audio>
+
+        <p>Click Music On to enjoy our brand music!</p>
+
+    </section>
+
+    <!-- Google Maps Iframe -->
+    <section class="media-section">
+
+        <h2 class="task-heading">Find Us</h2>
+
+        <iframe
+            src="https://maps.google.com/maps?q=Vijayawada&t=&z=13&output=embed"
+            width="600"
+            height="350"
+            title="Restaurant Location"
+            loading="lazy">
+        </iframe>
+
+    </section>
 
     <!-- Contact -->
     <section id="contact">
+
         <h2>Contact Us</h2>
 
         <form id="contact-form">
 
             <label for="name">Name:</label>
             <input type="text" id="name" required>
-            <br>
+
+            <br><br>
+
             <label for="email">Email:</label>
             <input type="email" id="email" required>
-            <br>
+
+            <br><br>
 
             <label for="message">Message:</label>
             <textarea id="message" required></textarea>
-            <br>
+
+            <br><br>
+
             <button type="submit">Submit</button>
 
         </form>
 
         <p id="form-message"></p>
 
-        <a href="mailto:hello@CraveBite.example">Email Us</a>
-        <a href="https://www.instagram.com/">Instagram</a>
+        <a href="mailto:hello@CraveBite.example">
+            <i class="fa-solid fa-envelope"></i> Email Us
+        </a>
+
+        <a href="https://www.instagram.com/">
+            <i class="fa-brands fa-instagram"></i> Instagram
+        </a>
+
     </section>
 
     <!-- Footer -->
     <footer>
+
         <h2>CRAVEBITE</h2>
-        <p>Your cravings, delivered!</p>
+
+        <p>have cravings, just have a Bite!</p>
+
+        <p>
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-facebook"></i>
+        </p>
+
         <p>Copyright © <span id="year"></span></p>
+
         <a href="#home">Back to Top</a>
+
     </footer>
 
-    <button id="top"> </button>
+    <button id="top" type="button">↑</button>
 
 </body>
 </html>
